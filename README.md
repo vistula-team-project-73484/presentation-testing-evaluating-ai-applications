@@ -9,8 +9,8 @@
 ## Links
 - GitHub repository: https://github.com/vistula-team-project-73484/presentation-testing-evaluating-ai-applications
 - YouTube recording: https://www.youtube.com/watch?v=YOUR_VIDEO_ID
-- PowerPoint: [presentation.pptx](presentation.pptx)
-- PDF (optional): [presentation.pdf](presentation.pdf)
+- PowerPoint: [presentation_A22_73484_73176.pptx](presentation_A22_73484_73176.pptx)
+- PDF (optional): [presentation_A22_73484_73176.pdf](presentation_A22_73484_73176.pdf)
 
 ## Learning objectives
 After watching this presentation, a viewer will be able to:
