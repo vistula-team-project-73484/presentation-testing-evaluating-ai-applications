@@ -7,7 +7,7 @@
 - **Tafadzwa Melisa Njela** (Student ID: `73176`, GitHub: `vistula-team-project-73176`) — Quality metrics, regression checks, latency/cost analysis, decoupled architecture design, and evaluation pipeline walkthrough and presentation design.
 
 ## Links
-- GitHub repository: https://github.com/Dudlwy/presentation-testing-evaluating-ai-applications
+- GitHub repository: https://github.com/vistula-team-project-73484/presentation-testing-evaluating-ai-applications
 - YouTube recording: https://www.youtube.com/watch?v=YOUR_VIDEO_ID
 - PowerPoint: [presentation.pptx](presentation.pptx)
 - PDF (optional): [presentation.pdf](presentation.pdf)
